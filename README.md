@@ -173,10 +173,10 @@ You can add screenshots here.
 BS Software Engineering
 
 GitHub:
-https://github.com/YourUsername
+https://github.com/ghannazubair21-debug
 
 LinkedIn:
-https://linkedin.com/in/YourLinkedIn
+https://www.linkedin.com/in/ghanna-zubair-11b1573a8/
 
 ---
 
