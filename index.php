@@ -256,44 +256,4 @@
 }
 </style>
 
-<!-- Replace the script with this simpler version -->
-<script>
-  
-document.addEventListener('DOMContentLoaded', function() {
-  const texts = ["Blog Generator", "Content Creator", "SEO Assistant"];
-  
-  let textIndex = 0;
-  let charIndex = 0;
-  let isPaused = false;
-  const typedTextElement = document.getElementById('typed-text');
-  
-  function type() {
-    if (isPaused) {
-      setTimeout(type, 1500);
-      isPaused = false;
-      return;
-    }
-    
-    const currentText = texts[textIndex];
-    const currentColor = colors[textIndex];
-    
-    if (charIndex <= currentText.length) {
-      // Typing
-      typedTextElement.innerHTML = `<span style="color: ${currentColor}">${currentText.substring(0, charIndex)}</span><span class="cursor"></span>`;
-      charIndex++;
-      setTimeout(type, 100);
-    } else {
-      // Finished typing, pause then move to next
-      isPaused = true;
-      charIndex = 0;
-      textIndex = (textIndex + 1) % texts.length;
-      setTimeout(type, 100);
-    }
-  }
-  
-  // Start typing animation
-  setTimeout(type, 1000);
-});
-</script>
-
 <?php include "includes/footer.php"; ?>

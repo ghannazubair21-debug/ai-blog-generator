@@ -67,24 +67,4 @@ $result = $stmt->get_result();
     <?php endif; ?>
 </div>
 
-<script>
-function copyBlogContent(blogId) {
-    const content = document.getElementById('content-' + blogId).innerText;
-    navigator.clipboard.writeText(content)
-        .then(() => alert('Blog content copied to clipboard!'))
-        .catch(err => alert('Failed to copy: ' + err));
-}
-
-
-function downloadBlog(id) {
-    const text = document.getElementById('content-' + id).innerText;
-    const blob = new Blob([text], { type: 'text/plain' });
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'blog-' + id + '.txt';
-    a.click();
-    URL.revokeObjectURL(a.href);
-}
-</script>
-
 <?php include "includes/footer.php"; ?>
